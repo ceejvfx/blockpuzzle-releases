@@ -1,8 +1,8 @@
 {
-  "versionName": "1.7.4",
-  "versionCode": 12,
-  "whatsNew": "The HUD now floats on the game scene like the preview — no white strips, and the guide bubble always shows the real instruction.\nThe dock mascot reacts to cutting: scared while you aim, crying during the cut, relieved after.\nUpdates download and install inside the app itself — no browser.",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.4/BlockPuzzle_Android.apk",
+  "versionName": "1.7.5",
+  "versionCode": 13,
+  "whatsNew": "The dock is compact again: small mascot, wide speech bubble, more of the play field visible.\nFixed the back-and-forth camera when the tray is full — bin framing now engages once and holds, with the tray and bin fully visible.\nThe mascot looks scared while you choose or aim a cut, and cries during the cut.\nUpdates download and install inside the app itself — no browser.",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.5/BlockPuzzle.apk",
   "apkSize": 3008492,
-  "sha256": "d219313e0296108fbf1d2ad128f870daba48d08bbabaa0919bb580efd139dd83"
+  "sha256": "18d1537a7290d7d1f6064324163ed3735291c21c7be1b5f3a065518df6310f55"
 }
