@@ -1,8 +1,1 @@
-{
-  "versionName": "1.7.5",
-  "versionCode": 13,
-  "whatsNew": "The dock is compact again: small mascot, wide speech bubble, more of the play field visible.\nFixed the back-and-forth camera when the tray is full — bin framing now engages once and holds, with the tray and bin fully visible.\nThe mascot looks scared while you choose or aim a cut, and cries during the cut.\nUpdates download and install inside the app itself — no browser.",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.5/BlockPuzzle.apk",
-  "apkSize": 3008492,
-  "sha256": "18d1537a7290d7d1f6064324163ed3735291c21c7be1b5f3a065518df6310f55"
-}
+{"apkSize": 3329635, "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.6/BlockPuzzle.apk", "sha256": "bb01d32afc11bcf32f2f255b3606bf3429e1f30d94b88aed84bd520be30af3a7", "versionCode": 14, "versionName": "1.7.6", "whatsNew": "Fixed the pause bug: after Resume, blocks respond to touch again.\nSmoother on more phones: the game now adapts render sharpness to keep frames steady — same look, less lag.\nNew Brutal FX: panic faces, juice bursts, splatters, screams and bin cries (Settings > Cut FX can switch back to Classic).\nNew feel: haptics, glowing placement footprint, settle bounce, layered sounds.\nRestart now asks first when you have progress in the level.\nRescue counter now tracks saved blocks correctly.\nMenu polish: the orange buddy hops with squash and stretch, and the glitch turns both mascots pitiful before they recover."}
