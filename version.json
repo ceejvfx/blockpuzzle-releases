@@ -1,8 +1,8 @@
 {
-  "versionName": "1.7.3",
-  "versionCode": 11,
-  "whatsNew": "True in-app updates: the update now downloads and installs inside the app itself — no browser. Watch the download progress right in the app, cancel any time, and the file is verified before installing.\nIf Android asks for a one-time allow-installs permission, the app guides you and continues by itself.",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.3/BlockPuzzle_Android.apk",
-  "apkSize": 2967304,
-  "sha256": "0de34c3ccd28421995e43b40bbe2270c56661eafdde15feed79cd878125487c2"
+  "versionName": "1.7.4",
+  "versionCode": 12,
+  "whatsNew": "The HUD now floats on the game scene like the preview — no white strips, and the guide bubble always shows the real instruction.\nThe dock mascot reacts to cutting: scared while you aim, crying during the cut, relieved after.\nUpdates download and install inside the app itself — no browser.",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.4/BlockPuzzle_Android.apk",
+  "apkSize": 3008492,
+  "sha256": "d219313e0296108fbf1d2ad128f870daba48d08bbabaa0919bb580efd139dd83"
 }
