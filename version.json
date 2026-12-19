@@ -1,6 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "1.7.2",
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.2/BlockPuzzle_Android.apk",
-  "whatsNew": "Every screen got a fresh chunky look: Settings with sliding toggles, Level Select with stars, locks and tower progress, About, the update prompt, loading and error cards, and the in-game victory card with mascot and stars now all match the menu. No more plain classic cards anywhere."
+  "versionName": "1.7.3",
+  "versionCode": 11,
+  "whatsNew": "True in-app updates: the update now downloads and installs inside the app itself — no browser. Watch the download progress right in the app, cancel any time, and the file is verified before installing.\nIf Android asks for a one-time allow-installs permission, the app guides you and continues by itself.",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.3/BlockPuzzle_Android.apk",
+  "apkSize": 2967304,
+  "sha256": "0de34c3ccd28421995e43b40bbe2270c56661eafdde15feed79cd878125487c2"
 }
