@@ -1,0 +1,8 @@
+{
+  "app": "Block Puzzle",
+  "versionName": "1.7.1",
+  "versionCode": 9,
+  "whatsNew": "Fixes a crash that stopped the app from opening on some phones.\nAdds in-app update checks with Update now / Later, plus Check for updates in Settings.\nThe game still plays fully offline; only the update check uses the internet.",
+  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.7.1/BlockPuzzle_Android.apk",
+  "apkSize": 2925415
+}
