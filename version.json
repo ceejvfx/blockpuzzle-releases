@@ -1,8 +1,1 @@
-{
-  "apkSize": 3322160,
-  "apkUrl": "https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.8.0/BlockPuzzle.apk",
-  "sha256": "71b0956ca8542c609056beca79d91cef5fb6ac0cdba88bea4420fda0f1314f7a",
-  "versionCode": 20,
-  "versionName": "1.8.0",
-  "whatsNew": "New: Exit bin now pops in with the game's overlay animation.\nBrutal Pack 2: scarier cuts, bin dread and combo streaks.\nNew Brutal intensity setting: Classic, Brutal or Extreme.\nNew Scar Gallery stats and Whisper Mode."
-}
+{"apkSize":3322160,"apkUrl":"https://github.com/ceejvfx/blockpuzzle-releases/releases/download/v1.8.1/BlockPuzzle.apk","sha256":"17b2c7d7e219a315cd938c617176cdb43a93b0e3bedc285a96e8a54fafc273a1","versionCode":21,"versionName":"1.8.1","whatsNew":"Fixed: the trashcan lid stays closed and opens only when a block is thrown in.\nFixed: finishing the board now reliably shows the level-complete card."}
